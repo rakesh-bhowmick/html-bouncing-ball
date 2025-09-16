@@ -1,0 +1,76 @@
+.First {
+  padding: 20px;
+  background-color: red;
+  border-radius: 100px;
+  animation-name: red;
+  animation-duration: 5s;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+}
+.bord {
+  border-bottom: 5px solid black;
+}
+
+@keyframes red {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.second {
+  padding: 20px;
+  background-color: rgb(255, 230, 0);
+  border-radius: 100px;
+  animation: yellow 5s infinite 1.2s;
+}
+@keyframes yellow {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.thard {
+  padding: 20px;
+  background-color: rgb(51, 0, 255);
+  border-radius: 100px;
+  animation: blue 5s infinite 1.4s;
+}
+@keyframes blue {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.fourth {
+  padding: 20px;
+  background-color: rgb(255, 0, 153);
+  border-radius: 100px;
+  animation: pink 5s infinite 1.6s;
+}
+@keyframes pink {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
